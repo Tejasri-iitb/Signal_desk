@@ -1,0 +1,4 @@
+,Original Macro-F1,Shifted Macro-F1,Performance Drop
+TF-IDF + Logistic Regression,0.756,0.676,0.08
+DistilBERT,0.703,0.661,0.042
+LSTM,0.574,0.485,0.089
